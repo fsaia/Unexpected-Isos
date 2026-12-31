@@ -1,5 +1,5 @@
 # Unexpected-Isos
-This repository contains Magma code (tested using Magma V2.28-27) related to the paper *Unexpected isogenies and isomorphisms between quotients of modular and Shimura curves* by Nikola Adžaga, Oana Padurariu, and Frederick Saia.
+This repository contains Magma code (tested using Magma V2.28-27) related to the paper *Unexpected isogenies and isomorphisms between quotients of modular and Shimura curves* by Nikola Adžaga, Oana Padurariu, and Frederick Saia ([arXiv:2611.36132](https://arxiv.org/abs/2611.36132)).
 
 
 ## LowGenusModular
