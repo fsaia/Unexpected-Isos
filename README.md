@@ -1,5 +1,5 @@
 # Unexpected-Isos
-This repository contains Magma code related to the paper *Unexpected isogenies and isomorphisms between quotients of modular and Shimura curves* by Nikola Adžaga, Oana Padurariu, and Frederick Saia.
+This repository contains Magma code (tested using Magma V2.28-27) related to the paper *Unexpected isogenies and isomorphisms between quotients of modular and Shimura curves* by Nikola Adžaga, Oana Padurariu, and Frederick Saia.
 
 
 ## LowGenusModular
@@ -117,6 +117,8 @@ is then a list of the form [ $g$, isog_lists], and each element of isog_lists is
 
 - `counting_points.m` and `tracesALL.m`: Functionality for computing finite field point counts of Atkin--Lehner quotients of Shimura curves, and trace data required for these computations up to large level. This code comes from work of the second and third named authors along with Pietro Mercuri and Claudio Stirpe (https://github.com/fsaia/ShimuraPointCounts).  
 
-- `all_atkin_lehner_10k.m` and `no_involution_star_pairs_10k.m`: lists containing information on Atkin--Lehner quotients of Shimura curves with no non--Atkin--Lehner automorphisms, from the same work and repository referenced in the prior item. See the comments on the individual files, or the linked repository, for details.  
+- `all_atkin_lehner_10k.m` and `no_involution_star_pairs_10k.m`: lists containing information on Atkin--Lehner quotients of Shimura curves with no non--Atkin--Lehner automorphisms, from the same work and repository referenced in the prior item. See the comments on the individual files, or the linked repository, for details.
+
+This work is licensed under the [MIT License](https://opensource.org/license/MIT).
 
 
